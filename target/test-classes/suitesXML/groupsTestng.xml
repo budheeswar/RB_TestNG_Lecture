@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Group_Suite">
+	<test name="SanityTest" enabled="false">
+		<groups>
+			<run>
+				<include name="sanity">
+				</include>
+			</run>
+		</groups>
+		<classes>
+			<class name="com.rb.groups.GroupsExample"></class>
+			<class name="com.rb.day1.LoginTest"></class>
+			<class name="com.rb.annotations.AnnotationsExample"></class>
+
+		</classes>
+	</test> <!-- Test -->
+	<test name="SmokeTest" enabled="true">
+		<groups>
+			<run>
+				<include name="smoke">
+				</include>
+			</run>
+		</groups>
+		<classes>
+			<class name="com.rb.groups.GroupsExample"></class>
+			<class name="com.rb.day1.LoginTest"></class>
+			<class name="com.rb.annotations.AnnotationsExample"></class>
+
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

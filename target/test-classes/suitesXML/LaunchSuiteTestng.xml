@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="RB_Suite">
+	<test name="Test1">
+		<classes>
+			<class name="com.rb.annotations.Websites">
+				<methods>
+					<include name="launchWebsite"></include>
+				</methods>
+			</class>
+		</classes>
+	</test> <!-- Test -->
+	<test name="Test2">
+		<classes>
+			<class name="com.rb.assertions.AssertionsTest">
+				<methods>
+					<include name="openCricbuzzTest"></include>
+				</methods>
+			</class>
+		</classes>
+	</test> <!-- Test -->
+	<test name="Test3">
+		<classes>
+			<class name="com.rb.day1.LoginTest">
+				<methods>
+					<include name="openFacebook"></include>
+				</methods>
+			</class>
+		</classes>
+	</test> 
+</suite> <!-- Suite -->

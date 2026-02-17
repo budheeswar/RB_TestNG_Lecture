@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+<parameter name="AppName" value="FLipkart"/>
+  <test name="Test1">
+    
+    <classes>
+      <class name="com.rb.parameter.ParametersExample"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test2">
+  <classes>
+  <class name="com.rb.parameter.ParameterExample2"/>
+  </classes>
+  </test>
+</suite> <!-- Suite -->
